@@ -1,0 +1,63 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Authentication
+.clerk/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Uploaded patient and report files (preserve directory via .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/
+tmp/
+
+# Backups and temporary files
+backups/
+*.bak
+*_backup.py
+*_tested.py
+logs.txt
+*.log
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.localized
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
